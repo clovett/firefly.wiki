@@ -2,11 +2,11 @@
 
 Arduino based fire works controller designed to communicate with Windows app over XBee serial port.  
 
-![](\images\launcher.png)
+![](https://github.com/clovett/firefly/wiki/images/launcher.png)
 
 The windows app allows you to launch the tubes using touch screen, or do programmed sequential launches with different timings.  The app is WPF C# and only 350 lines, so it is very easy to modify to add new features.
 
-![](\images\app.png)
+![](https://github.com/clovett/firefly/wiki/images/app.png)
 
 Messages are five byte messages arranged as follows:
 
@@ -38,4 +38,4 @@ Checksum is a right shift once and a xor starting with zero.
 
 This is an actual shot launched by this app on 4th July 2016:
 
-![](images\fireworks.png)
+![](https://github.com/clovett/firefly/wiki/images/fireworks.png)
