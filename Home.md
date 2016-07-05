@@ -2,7 +2,7 @@
 
 Arduino based fire works controller designed to communicate with Windows app over XBee serial port.  
 
-![](./images/launcher.png)
+![](images/launcher.png)
 
 The windows app allows you to launch the tubes using touch screen, or do programmed sequential launches with different timings.  The app is WPF C# and only 350 lines, so it is very easy to modify to add new features.
 
