@@ -3,7 +3,7 @@
 [Espressif ESP32](https://www.espressif.com/en/products/hardware/esp32/overview) based fire works controller designed to communicate with Windows app over Wifi.  
 
 See 
-[![video](videothumbnail.jpg)(https://youtu.be/7F676ONwn2Y)](https://youtu.be/7F676ONwn2Y)
+[![video](https://github.com/clovett/firefly/wiki/images/videothumbnail.jpg)(https://youtu.be/7F676ONwn2Y)](https://youtu.be/7F676ONwn2Y)
 
 So all you need to do is buy some fire works, and wire each tube up to the Hubs.  
 Here you can see 40 tubes which will definitely entertain the neighborhood !!
