@@ -14,7 +14,7 @@ The windows app allows you to launch the tubes using touch screen, or do program
 
 ![](https://github.com/clovett/firefly/wiki/images/app.png)
 
-##Enjoy!
+## Enjoy!
 
 Check out this fun video of the launcher in action;
 
