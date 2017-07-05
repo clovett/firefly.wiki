@@ -8,7 +8,7 @@ Here you can see a completed system with 10 tubes wired to a hub.
 
 ![](https://github.com/clovett/firefly/wiki/images/System.png)
 
-So all you need to do is buy some fire works, and load the tubes, and connect nicrhome wire to each fuse.
+So all you need to do is buy some fire works, and load the tubes, and connect nichrome wire to each fuse.
 
 The windows app allows you to launch the tubes using touch screen, or do programmed sequential launches with different timings.  
 
@@ -18,7 +18,7 @@ The windows app allows you to launch the tubes using touch screen, or do program
 
 Check out this fun video of the launcher in action;
 
-[![thumbnail](https://github.com/clovett/firefly/wiki/images/VideoThumnail.png)](https://1drv.ms/v/s!AoS-ymEfLuCLp4oiJLICNNhpbJ15RA)
+[![thumbnail](https://github.com/clovett/firefly/wiki/images/videothumnail2.png)](https://1drv.ms/v/s!AoS-ymEfLuCLp4oiJLICNNhpbJ15RA)
 
 ## Source Code
 
