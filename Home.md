@@ -5,10 +5,11 @@
 See 
 [![video](https://github.com/clovett/firefly/wiki/images/videothumbnail.jpg)(https://youtu.be/7F676ONwn2Y)](https://youtu.be/7F676ONwn2Y)
 
-So all you need to do is buy some fire works, and wire each tube up to the Hubs.  
-Here you can see 40 tubes which will definitely entertain the neighborhood !!
+Here you can see a completed system with 10 tubes wired to a hub.
 
-![](https://github.com/clovett/firefly/wiki/images/launcher.png)
+![](https://github.com/clovett/firefly/wiki/images/System.png)
+
+So all you need to do is buy some fire works, and load the tubes, and connect nicrhome wire to each fuse.
 
 The windows app allows you to launch the tubes using touch screen, or do programmed sequential launches with different timings.  The app is WPF C# and only 350 lines, so it is very easy to modify to add new features.
 
@@ -16,9 +17,8 @@ The windows app allows you to launch the tubes using touch screen, or do program
 
 ##Enjoy!
 
-This is an actual shot launched by this app on 4th July 2016:
-
-![](https://github.com/clovett/firefly/wiki/images/fireworks.png)
+Check out this fun video of the launcher in action.
+[![thumbnail](https://github.com/clovett/firefly/wiki/images/VideoThumnail.png)](https://1drv.ms/v/s!AoS-ymEfLuCLp4oiJLICNNhpbJ15RA)
 
 ## Source Code
 
