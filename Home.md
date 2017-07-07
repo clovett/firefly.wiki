@@ -1,9 +1,10 @@
 # Welcome to the firefly wiki!
 
-[Espressif ESP32](https://www.espressif.com/en/products/hardware/esp32/overview) based fire works controller designed to communicate with Windows app over Wifi.  
+Firefly is an electronic fireworks launching system including 
+[Espressif ESP32](https://www.espressif.com/en/products/hardware/esp32/overview) based fire works controller designed to communicate with 
+a companion [Windows app](https://www.microsoft.com/store/apps/9nmtd6jl8lxf) over Wifi.  
 
  [![video](https://github.com/clovett/firefly/wiki/images/videothumbnail.jpg)](https://youtu.be/82G-fjYEpGI)
-
 
 So all you need to do is buy some fire works, and load the tubes, and connect nichrome wire to each fuse.  The windows app allows you to launch the tubes using touch screen, or do programmed sequential launches with different timings.  
 
