@@ -10,7 +10,7 @@ So all you need to do is buy some fire works, and load the tubes, and connect ni
 
 ![](https://github.com/clovett/firefly/wiki/images/app.png)
 
-## Enjoy!
+## Video
 
 Check out this fun video of eight launchers in action:
 
@@ -19,3 +19,7 @@ Check out this fun video of eight launchers in action:
 ## Source Code
 
 Get the [Open Source Code](https://github.com/clovett/firefly).
+
+## Fun for the whole family
+
+[fireworks.png](https://github.com/clovett/firefly/wiki/images/fireworks.png)
