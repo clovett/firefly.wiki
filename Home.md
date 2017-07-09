@@ -22,4 +22,4 @@ Get the [Open Source Code](https://github.com/clovett/firefly).
 
 ## Fun for the whole family
 
-[fireworks.png](https://github.com/clovett/firefly/wiki/images/fireworks.png)
+![fireworks.png](https://github.com/clovett/firefly/wiki/images/fireworks.png)
